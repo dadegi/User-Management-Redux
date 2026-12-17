@@ -88,6 +88,7 @@ const UsersList = () => {
 				<Table striped bordered hover responsive>
 					<thead>
 						<tr>
+							<th>Seleziona per eliminare</th>
 							<th>Nome completo</th>
 							<th>Username</th>
 							<th>Email</th>
@@ -113,7 +114,7 @@ const UsersList = () => {
 										Dettagli
 									</Link>
 									<Link
-										to={`users/${user.id}/edit`}
+										to={`/users/${user.id}/edit`}
 										className='btn btn-sm btn-outline-secondary me-2'
 									>
 										Modifica
